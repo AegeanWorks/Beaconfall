@@ -75,6 +75,10 @@ beaconfall/
 > **AI-Generated Brand Artwork.** The banner and logo are **AI-generated brand assets**. They are illustrative and may not literally depict every feature or the full project scope.
 <!-- aegean:brand-assets:end -->
 
+## Vendored Keystone engine
+
+This archived copy bundles the former Python Keystone engine under `vendor/keystone/` (frozen snapshot from before the Rust rewrite, commit `b2823fc^`) so it stays runnable without a Keystone checkout: `python play.py --simulate --frames 120` uses the vendored engine automatically. Headless simulation needs numpy; rendered runs need the pinned PyOpenGL/glfw stack in `vendor/requirements.txt`.
+
 ## License
 
 Free for personal play under the Aegean Game License 1.1; see [LICENSE](LICENSE). Commercial use requires the license described in [COMMERCIAL.md](COMMERCIAL.md).
